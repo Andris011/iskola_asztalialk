@@ -1,0 +1,14 @@
+/home/Andris/RiderProjects/iskola_asztalialkalmazasok/bin/Debug/net9.0/iskola_asztalialkalmazasok
+/home/Andris/RiderProjects/iskola_asztalialkalmazasok/bin/Debug/net9.0/iskola_asztalialkalmazasok.deps.json
+/home/Andris/RiderProjects/iskola_asztalialkalmazasok/bin/Debug/net9.0/iskola_asztalialkalmazasok.runtimeconfig.json
+/home/Andris/RiderProjects/iskola_asztalialkalmazasok/bin/Debug/net9.0/iskola_asztalialkalmazasok.dll
+/home/Andris/RiderProjects/iskola_asztalialkalmazasok/bin/Debug/net9.0/iskola_asztalialkalmazasok.pdb
+/home/Andris/RiderProjects/iskola_asztalialkalmazasok/obj/Debug/net9.0/iskola_asztalialkalmazasok.GeneratedMSBuildEditorConfig.editorconfig
+/home/Andris/RiderProjects/iskola_asztalialkalmazasok/obj/Debug/net9.0/iskola_asztalialkalmazasok.AssemblyInfoInputs.cache
+/home/Andris/RiderProjects/iskola_asztalialkalmazasok/obj/Debug/net9.0/iskola_asztalialkalmazasok.AssemblyInfo.cs
+/home/Andris/RiderProjects/iskola_asztalialkalmazasok/obj/Debug/net9.0/iskola_asztalialkalmazasok.csproj.CoreCompileInputs.cache
+/home/Andris/RiderProjects/iskola_asztalialkalmazasok/obj/Debug/net9.0/iskola_asztalialkalmazasok.dll
+/home/Andris/RiderProjects/iskola_asztalialkalmazasok/obj/Debug/net9.0/refint/iskola_asztalialkalmazasok.dll
+/home/Andris/RiderProjects/iskola_asztalialkalmazasok/obj/Debug/net9.0/iskola_asztalialkalmazasok.pdb
+/home/Andris/RiderProjects/iskola_asztalialkalmazasok/obj/Debug/net9.0/iskola_asztalialkalmazasok.genruntimeconfig.cache
+/home/Andris/RiderProjects/iskola_asztalialkalmazasok/obj/Debug/net9.0/ref/iskola_asztalialkalmazasok.dll
