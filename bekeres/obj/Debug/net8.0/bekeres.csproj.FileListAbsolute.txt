@@ -1,0 +1,14 @@
+C:\Users\Diák\source\repos\bekeres\bin\Debug\net8.0\bekeres.exe
+C:\Users\Diák\source\repos\bekeres\bin\Debug\net8.0\bekeres.deps.json
+C:\Users\Diák\source\repos\bekeres\bin\Debug\net8.0\bekeres.runtimeconfig.json
+C:\Users\Diák\source\repos\bekeres\bin\Debug\net8.0\bekeres.dll
+C:\Users\Diák\source\repos\bekeres\bin\Debug\net8.0\bekeres.pdb
+C:\Users\Diák\source\repos\bekeres\obj\Debug\net8.0\bekeres.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Diák\source\repos\bekeres\obj\Debug\net8.0\bekeres.AssemblyInfoInputs.cache
+C:\Users\Diák\source\repos\bekeres\obj\Debug\net8.0\bekeres.AssemblyInfo.cs
+C:\Users\Diák\source\repos\bekeres\obj\Debug\net8.0\bekeres.csproj.CoreCompileInputs.cache
+C:\Users\Diák\source\repos\bekeres\obj\Debug\net8.0\bekeres.dll
+C:\Users\Diák\source\repos\bekeres\obj\Debug\net8.0\refint\bekeres.dll
+C:\Users\Diák\source\repos\bekeres\obj\Debug\net8.0\bekeres.pdb
+C:\Users\Diák\source\repos\bekeres\obj\Debug\net8.0\bekeres.genruntimeconfig.cache
+C:\Users\Diák\source\repos\bekeres\obj\Debug\net8.0\ref\bekeres.dll
